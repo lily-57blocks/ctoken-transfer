@@ -1,0 +1,17 @@
+{
+  "name": "ctoken-transfer",
+  "version": "1.0.0",
+  "description": "Transfer FSB tokens via Canton JSON Ledger API v2",
+  "type": "module",
+  "scripts": {
+    "transfer": "tsx transfer.ts"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
